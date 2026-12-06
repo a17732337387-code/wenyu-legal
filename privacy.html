@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>隐私政策 · 文雨</title>
+<style>
+  :root{--bg:#0f1115;--card:#171a21;--line:#262a33;--text:#e6e9ef;--sub:#98a1b0;--brand:#6f86ff}
+  @media (prefers-color-scheme: light){
+    :root{--bg:#f6f7f9;--card:#fff;--line:#e6e8ec;--text:#1b1f27;--sub:#5b6472;--brand:#2f5bff}
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);
+       font:16px/1.85 -apple-system,"PingFang SC","HarmonyOS Sans SC","Microsoft YaHei",sans-serif}
+  .wrap{max-width:760px;margin:0 auto;padding:48px 22px 80px}
+  header{border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:28px}
+  h1{font-size:26px;margin:0 0 10px;letter-spacing:.5px}
+  .intro{color:var(--sub);font-size:14.5px;line-height:1.9}
+  section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:0 0 16px}
+  h2{font-size:16.5px;margin:0 0 12px;color:var(--brand)}
+  p{margin:0 0 11px;font-size:14.8px}
+  p:last-child{margin-bottom:0}
+  .tbl{overflow-x:auto;margin-top:12px}
+  table{width:100%;border-collapse:collapse;font-size:13px;line-height:1.7}
+  th{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);color:var(--sub);font-weight:600;white-space:nowrap}
+  td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  footer{margin-top:32px;color:var(--sub);font-size:12.5px;line-height:1.8;border-top:1px solid var(--line);padding-top:18px}
+  a{color:var(--brand)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>隐私政策</h1>
+    <div class="intro">本政策说明「文雨」如何处理你的个人信息。核心原则：数据留在你的设备上，我们没有服务器，也无法查看你的对话与记忆。</div>
+  </header>
+    <section>
+      <h2>引言</h2>
+      <p>本政策说明「文雨」应用（以下简称「本应用」）如何处理你的个人信息。我们遵循「最小必要、本地优先」原则：本应用没有自建服务器，你的角色、对话、记忆默认只保存在你的设备上。</p>
+      <p>本政策版本 v1.0，生效日期 2026-12-04。若我们变更处理方式，会更新版本并在应用内提示。</p>
+    </section>
+    <section>
+      <h2>一、我们不收集什么</h2>
+      <p>我们（开发者）不收集你的账号信息、手机号、通讯录、位置、设备标识符（IMEI/OAID）、剪贴板内容，也不含任何统计、广告、推送 SDK。</p>
+      <p>我们无法查看你的对话内容与记忆数据；它们存储在你的设备沙箱内，只有你本人可以访问和删除。</p>
+    </section>
+    <section>
+      <h2>二、我们处理哪些信息、为什么处理</h2>
+      <p>下表按用途列出本应用实际处理的每一类信息。表内「仅本机」指数据不会离开你的设备。</p>
+      <div class="tbl"><table>
+        <thead><tr><th>信息类型</th><th>具体字段</th><th>处理场景</th><th>是否必需</th><th>处理目的</th><th>存放位置</th></tr></thead>
+        <tbody><tr><td>对话内容</td><td>你输入的文字</td><td>每次发送消息时</td><td>必需（不输入无法对话）</td><td>发送给你选定的模型服务以生成回复</td><td>仅本机；同时传输至你选择的模型服务商</td></tr>
+        <tr><td>AI 回复</td><td>模型返回的文本</td><td>每次收到回复时</td><td>必需</td><td>显示在聊天界面、按需语音朗读</td><td>仅本机</td></tr>
+        <tr><td>长期记忆</td><td>笔记、日记、周记、人物条目、自述</td><td>使用中自动整理（每天一次回顾）</td><td>必需（可在设置中清空）</td><td>让角色在后续对话中记得你说过的事</td><td>仅本机 App 沙箱</td></tr>
+        <tr><td>图片</td><td>你拍摄或从相册选择的图片、视频通话截取的画面帧</td><td>你主动发图或开启「自动看」时</td><td>可选（你主动触发）</td><td>发送给视觉模型生成画面描述</td><td>图片存于本机；画面帧不落盘</td></tr>
+        <tr><td>语音</td><td>麦克风采集的音频流</td><td>你主动开启免提通话时</td><td>可选（你主动触发）</td><td>在本机识别为文字后用于对话</td><td>不保存录音，不落盘</td></tr>
+        <tr><td>设置与偏好</td><td>主题、字体、音色、主动说话、记忆策略等</td><td>你每次修改设置时</td><td>必需</td><td>保持你的使用习惯</td><td>仅本机</td></tr>
+        <tr><td>API Key</td><td>你填写的 DeepSeek / 百炼 Key</td><td>你主动填写时</td><td>必需（否则无法调用模型）</td><td>用于调用对应服务商接口</td><td>仅存于本机应用内存储，不上传给我们；设备备份、系统迁移或已 root 的设备可能读取该数据，建议不要在共享设备上长期保存 Key</td></tr></tbody>
+      </table></div>
+    </section>
+    <section>
+      <h2>三、设备权限与调用场景</h2>
+      <p>本应用只申请三项权限，且全部遵循「用时才申请、不用不读取」：</p>
+      <div class="tbl"><table>
+        <thead><tr><th>权限</th><th>对应功能</th><th>申请时机</th><th>拒绝后的影响</th><th>关闭方式</th></tr></thead>
+        <tbody><tr><td>ohos.permission.INTERNET</td><td>调用模型服务、获取天气与新闻</td><td>首次启动联网时（系统默认授予）</td><td>应用无法对话</td><td>系统设置 → 应用 → 文雨 → 权限</td></tr>
+        <tr><td>ohos.permission.MICROPHONE</td><td>免提通话时把你的话转成文字</td><td>第一次使用语音功能时</td><td>无法语音对话，可改用打字</td><td>同上，或应用内关闭通话</td></tr>
+        <tr><td>ohos.permission.CAMERA</td><td>拍照发给角色、视频通话显示你的画面</td><td>第一次拍照/视频通话时</td><td>无法拍照与视频通话</td><td>同上</td></tr>
+        <tr><td>相册（系统选择器）</td><td>从相册选一张图作为聊天图片或背景</td><td>你点「从相册选一张」时</td><td>无法选图</td><td>无需授权，系统选择器单次授权</td></tr></tbody>
+      </table></div>
+    </section>
+    <section>
+      <h2>四、信息如何流转</h2>
+      <p>以一次普通对话为例：你在应用内输入文字 → 应用将「角色设定 + 最近对话 + 与你问题相关的记忆片段」组合成请求 → 直接由你的设备发送给你选择的模型服务商（如 DeepSeek）→ 服务商返回文本 → 应用显示并保存到本机。</p>
+      <p>整个链路不经过我们的服务器。我们没有能力查看、修改、留存你的对话。</p>
+      <p>语音识别在本机完成；语音合成在填写百炼 Key 时由服务商完成（发送待朗读文本），不填则使用系统离线音色。</p>
+    </section>
+    <section>
+      <h2>五、委托处理与第三方共享</h2>
+      <p>我们不会向任何第三方出售、出租、交换你的个人信息。以下是为了实现功能必须发生的第三方调用：</p>
+      <div class="tbl"><table>
+        <thead><tr><th>服务商</th><th>场景</th><th>传输内容</th><th>是否可关闭</th><th>服务商隐私政策</th></tr></thead>
+        <tbody><tr><td>DeepSeek（深度求索）</td><td>生成对话回复</td><td>角色设定、最近的对话记录、与你问题相关的记忆片段</td><td>不填 Key 即不启用</td><td>见服务商官网</td></tr>
+        <tr><td>阿里云百炼</td><td>语音合成、图像理解</td><td>待朗读文本；或你发送/截取的图片</td><td>不填 Key 即不启用；视觉可单独关</td><td>见服务商官网</td></tr>
+        <tr><td>火山引擎（豆包语音 / 方舟）</td><td>语音合成、图像理解</td><td>待朗读文本；或你发送/截取的图片</td><td>不填 Key 即不启用</td><td>见服务商官网</td></tr>
+        <tr><td>OpenAI 兼容接口（你自己填的地址）</td><td>语音合成、图像理解</td><td>待朗读文本；或你发送/截取的图片</td><td>不填 Key 即不启用</td><td>以你填写的服务商为准</td></tr>
+        <tr><td>Open-Meteo</td><td>查询天气</td><td>城市名称（你填写的那一项）</td><td>可在设置中关闭天气</td><td>见服务商官网</td></tr>
+        <tr><td>新闻 RSS 源</td><td>获取公开新闻标题</td><td>不发送任何用户信息（仅请求公开页面）</td><td>可在设置中关闭新闻</td><td>不适用</td></tr></tbody>
+      </table></div>
+    </section>
+    <section>
+      <h2>六、存储地点与期限</h2>
+      <p>所有数据存储在你的设备应用沙箱内，不上传、不备份到云端（除非你自己导出文件）。</p>
+      <p>保存期限由本应用内置的「遗忘」规则控制：日常流水保留 30 天；日记在压缩成周记后原文转入归档目录（你在「记忆 → 已归档的日记」可查看）；笔记按「使用强度」衰减，长期不用的自动归档。</p>
+      <p>卸载应用会删除全部本地数据且不可恢复。换机前请使用「设置 → 数据与备份 → 导出备份」。</p>
+    </section>
+    <section>
+      <h2>七、数据出境</h2>
+      <p>我们不向境外提供你的个人信息。你选择的模型服务商（DeepSeek、阿里云百炼）均为境内服务；若你自行配置了境外代理或境外模型服务，该行为由你自行决定并承担相应责任。</p>
+    </section>
+    <section>
+      <h2>八、未成年人保护</h2>
+      <p>本应用面向 16 周岁以上用户。首次启动时我们会要求你确认已年满 16 周岁。</p>
+      <p>若你是未成年人，请在监护人同意和指导下使用；监护人发现未成年人未经同意使用的，可联系我们协助删除相关数据。</p>
+      <p>本应用不设内购、不含广告，也不鼓励长时间连续使用。</p>
+    </section>
+    <section>
+      <h2>九、你的权利与操作路径</h2>
+      <p>你可以随时行使以下权利，全部在应用内完成，无需联系我们：</p>
+      <div class="tbl"><table>
+        <thead><tr><th>权利</th><th>应用内入口</th><th>说明</th></tr></thead>
+        <tbody><tr><td>查阅</td><td>角色 → 记忆 / 设置</td><td>查看记忆、日记、设置</td></tr>
+        <tr><td>更正</td><td>角色 → 编辑资料 / 记忆 → 编辑「我是谁」</td><td>修改角色资料与自述</td></tr>
+        <tr><td>删除单条</td><td>记忆 → 每条右侧 ✕</td><td>删除指定笔记</td></tr>
+        <tr><td>删除全部记忆</td><td>设置 → 数据与备份 → 清空全部记忆</td><td>仅删除当前角色的记忆</td></tr>
+        <tr><td>删除对话</td><td>设置 → 数据与备份 → 清空当前对话</td><td>同时删除该角色的聊天图片</td></tr>
+        <tr><td>删除角色</td><td>角色列表左滑 → 删除</td><td>删除角色及其记忆</td></tr>
+        <tr><td>导出（数据可携带）</td><td>设置 → 数据与备份 → 导出备份</td><td>导出全部角色、记忆、图片</td></tr>
+        <tr><td>撤回同意</td><td>卸载应用即可撤回全部授权</td><td>再次安装会重新询问</td></tr></tbody>
+      </table></div>
+    </section>
+    <section>
+      <h2>十、安全措施</h2>
+      <p>数据存放于系统应用沙箱，其他应用无法直接访问。</p>
+      <p>与模型服务的通信使用 HTTPS 加密。API Key 仅保存在本机，不写入日志、不上传。</p>
+      <p>请注意：设备丢失、被他人解锁、系统被 root 等情形可能导致本地数据泄露，这超出我们的可控范围。建议为设备设置锁屏密码。</p>
+    </section>
+    <section>
+      <h2>十一、政策更新</h2>
+      <p>本政策更新时，我们会更新文首版本号与生效日期，并在应用内以弹窗或版本说明提示你。</p>
+      <p>若更新涉及处理目的、信息类型或共享对象的实质变化，我们会再次征求你的同意。</p>
+    </section>
+    <section>
+      <h2>十二、联系我们</h2>
+      <p>个人信息保护相关咨询、投诉、举报，可发送邮件至：a17732337387@163.com。</p>
+      <p>我们会在收到后 15 个工作日内答复。若你对答复不满意，可向网信、工信、市场监管等主管部门投诉。</p>
+      <p>版本：v1.0　生效日期：2026-12-04</p>
+    </section>
+  <footer>应用名称：文雨 · 包名 com.wenyu.pet · 本页面可公开访问，内容与应用内展示一致。</footer>
+</div>
+</body>
+</html>
